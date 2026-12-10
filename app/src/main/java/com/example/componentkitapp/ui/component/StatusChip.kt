@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 enum class Status { Pending, Active, Done }
-
+//with the Part D color animation
 @Composable
 fun StatusChip(status: Status, modifier: Modifier = Modifier) {
     val target = when (status) {
